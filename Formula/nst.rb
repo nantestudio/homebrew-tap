@@ -1,13 +1,13 @@
 class Nst < Formula
   desc "Nante Studio CLI - unified secrets, links, ads, and app store management"
   homepage "https://github.com/nantestudio/lamancha"
-  url "https://github.com/nantestudio/homebrew-tap/releases/download/nst-v5.23.0/nst-v5.23.0-macos-universal.tar.gz", using: :nounzip
-  sha256 "f0f7b0205c61d7bc633c1017618140b5815a7fb61f21e771fa15bb4ee73594e3"
-  version "5.23.0"
+  url "https://github.com/nantestudio/homebrew-tap/releases/download/nst-v5.25.0/nst-v5.25.0-macos-universal.tar.gz", using: :nounzip
+  sha256 "ffd8592da0b8e347056d7d4631e8f841ba8a85af1d25d50bfe17c80e8c2c5c67"
+  version "5.25.0"
   license "MIT"
 
   def install
-    system "tar", "xzf", "nst-v5.23.0-macos-universal.tar.gz"
+    system "tar", "xzf", "nst-v5.25.0-macos-universal.tar.gz"
     bin.install "nst"
   end
 
